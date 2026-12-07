@@ -119,23 +119,23 @@ if ($format === 'json') {
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --primary: #3654a4;
-      --navy: #1a326b;
-      --dark: #10214a;
-      --accent: #ec173a;
-      --bg: #f4f6fb;
+      --primary: #0054a6;
+      --navy: #002b5c;
+      --dark: #001b3a;
+      --accent: #909498;
+      --bg: #f4f7fa;
       --surface: #ffffff;
       --text: #1e293b;
       --text-muted: #64748b;
-      --border: #e2e8f0;
+      --border: #dce4ee;
       --success: #10b981;
-      --danger: #ef4444;
+      --danger: #dc2626;
       --warning: #f59e0b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-      background: linear-gradient(135deg, #10214a 0%, #1a326b 40%, #29478c 100%);
+      background: linear-gradient(135deg, #001b3a 0%, #002b5c 45%, #0054a6 100%);
       min-height: 100vh;
       display: flex;
       align-items: center;
@@ -240,7 +240,7 @@ if ($format === 'json') {
       padding: 2px 8px;
       border-radius: 4px;
       font-weight: 700;
-      color: var(--accent);
+      color: var(--primary);
       font-family: monospace;
     }
 
@@ -301,7 +301,7 @@ if ($format === 'json') {
 
   <div class="install-card">
     <div class="header">
-      <img src="../assets/logo.png" alt="Franchise Ready Logo" class="logo-img">
+      <img src="../assets/logo.png" alt="SAFA - Safaa Al Basira Logo" class="logo-img">
       <h1 class="title">Database Setup & Diagnostics</h1>
       <p class="subtitle">Franchise Ready Saudi Arabia • Project & Updates Tracker</p>
     </div>
@@ -387,7 +387,7 @@ if ($format === 'json') {
           </a>
           <form method="POST" style="margin-top: 6px;">
             <input type="hidden" name="action" value="reset_admin">
-            <button type="submit" class="btn btn-secondary" style="width:100%; font-size: 0.85rem; color: #3654a4;">
+            <button type="submit" class="btn btn-secondary" style="width:100%; font-size: 0.85rem; color: #0054a6;">
               <span>🔑 Reset Admin Login to Default (ibraheem01 / 123456789)</span>
             </button>
           </form>

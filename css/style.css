@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Franchise Ready (فرنشايز ريدي السعودية) - Executive Tracker Stylesheet
-   Corporate Identity: Royal Blue (#3654a4), Deep Navy (#1a326b) & Scarlet Red (#ec173a)
+   SAFA (Safaa Al Basira - شركة صفاء البصيرة) - Executive Tracker Stylesheet
+   Corporate Identity: SAFA Cobalt Blue (#0054a6), Deep Navy (#002b5c), Steel Blue (#2c5270) & Metallic Silver (#909498)
    Bilingual Support (English & Arabic RTL / LTR), Fully Responsive (Mobile, Tablet, Desktop)
    User Authentication & Access Control, Dynamic Department Management
    Dedicated Standalone Login Page Styles
@@ -12,23 +12,35 @@
   --font-primary: var(--font-en);
   --font-mono: 'JetBrains Mono', monospace;
 
-  /* Franchise Ready Official Brand Palette */
-  --brand-navy: #1a326b;          /* Corporate Royal Navy */
-  --brand-navy-dark: #102149;
-  --brand-blue: #3654a4;          /* "Franchise" & "F" Blue */
-  --brand-blue-light: #5274cc;
+  /* SAFA Official Brand Palette (Extracted from SAFA / Safaa Al Basira Logo) */
+  --brand-navy: #002b5c;          /* SAFA Deep Executive Navy */
+  --brand-navy-dark: #001b3a;     /* SAFA Midnight Navy */
+  --brand-blue: #0054a6;          /* SAFA Signature Cobalt Blue ("SAFA" Logotype) */
+  --brand-blue-hover: #004285;    /* SAFA Deep Cobalt Hover */
+  --brand-blue-light: #1a73c8;    /* SAFA Vivid Azure Interactive Accent */
+  --brand-blue-subtle: #e6f0fa;   /* SAFA Soft Ice Tint */
+  --brand-blue-glow: rgba(0, 84, 166, 0.34);
+  --brand-steel: #2c5270;         /* SAFA Steel Blue ("SAFAA AL BASIRA" Subtext) */
+  --brand-silver: #909498;        /* SAFA Metallic Silver ("F" Arch & Divider) */
+  --brand-silver-light: #b8bdc2;  /* SAFA Brushed Silver Highlight */
+  --brand-silver-glow: rgba(144, 148, 152, 0.32);
 
-  --brand-red: #ec173a;           /* "Ready" & "R" Scarlet Red */
-  --brand-red-hover: #d31031;
+  /* Compatibility Aliases */
+  --primary-blue: var(--brand-blue);
+  --border-color: var(--surface-border);
+
+  /* Semantic Danger / Alert Tokens (Strict Functional Warning/Delayed/Delete Only) */
+  --brand-red: #dc2626;
+  --brand-red-hover: #b91c1c;
   --brand-red-subtle: #fee2e2;
-  --brand-red-glow: rgba(236, 23, 58, 0.32);
+  --brand-red-glow: rgba(220, 38, 38, 0.28);
 
   /* Neutrals & Layout */
-  --body-bg: #f3f6fa;
+  --body-bg: #f4f7fa;
   --surface: #ffffff;
   --surface-hover: #f8fafc;
-  --surface-border: #e2e8f0;
-  --surface-shadow: 0 4px 16px -2px rgba(26, 50, 107, 0.06), 0 2px 6px -2px rgba(26, 50, 107, 0.03);
+  --surface-border: #dce4ee;
+  --surface-shadow: 0 4px 16px -2px rgba(0, 43, 92, 0.06), 0 2px 6px -2px rgba(0, 43, 92, 0.03);
 
   --text-main: #0f172a;
   --text-secondary: #334155;
@@ -36,21 +48,21 @@
   --text-light: #94a3b8;
 
   /* Status Tokens */
-  --status-inprogress-bg: #e0f2fe;
-  --status-inprogress-text: #0284c7;
-  --status-inprogress-dot: #0284c7;
-  --status-inprogress-bar: #0284c7;
+  --status-inprogress-bg: #e6f0fa;
+  --status-inprogress-text: #0054a6;
+  --status-inprogress-dot: #0054a6;
+  --status-inprogress-bar: #0054a6;
 
   --status-delayed-bg: #fee2e2;
-  --status-delayed-text: #ec173a;
-  --status-delayed-dot: #ec173a;
-  --status-delayed-bar: #ec173a;
+  --status-delayed-text: #dc2626;
+  --status-delayed-dot: #dc2626;
+  --status-delayed-bar: #dc2626;
   --status-delayed-row: #fff5f5;
 
-  --status-completed-bg: #1a326b;
+  --status-completed-bg: #002b5c;
   --status-completed-text: #ffffff;
   --status-completed-dot: #38bdf8;
-  --status-completed-bar: #1a326b;
+  --status-completed-bar: #002b5c;
 
   /* Design Constants */
   --radius-sm: 6px;
@@ -84,13 +96,13 @@ html[dir="rtl"] body {
 }
 
 /* ==========================================================================
-   Header: Franchise Ready Executive Royal Navy Bar with Red Accent
+   Header: SAFA Executive Deep Navy Bar with Metallic Silver Accent
    ========================================================================== */
 .app-header {
-  background: linear-gradient(180deg, #1b326d 0%, #10214a 100%);
+  background: linear-gradient(180deg, #003a75 0%, #002248 100%);
   color: #ffffff;
-  border-bottom: 4px solid var(--brand-red);
-  box-shadow: 0 4px 20px rgba(16, 33, 74, 0.35);
+  border-bottom: 4px solid var(--brand-silver);
+  box-shadow: 0 4px 20px rgba(0, 27, 58, 0.35);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -113,7 +125,7 @@ html[dir="rtl"] body {
   gap: 1.15rem;
 }
 
-/* Franchise Ready Logo Presentation Card */
+/* SAFA Logo Presentation Card */
 .brand-logo-card {
   display: inline-flex;
   align-items: center;
@@ -130,8 +142,8 @@ html[dir="rtl"] body {
 
 .brand-logo-card:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(236, 23, 58, 0.3);
-  border-color: var(--brand-red);
+  box-shadow: 0 6px 16px var(--brand-blue-glow);
+  border-color: var(--brand-silver-light);
 }
 
 .brand-logo-img {
@@ -162,17 +174,18 @@ html[dir="rtl"] body {
 }
 
 .live-status-badge {
-  background-color: var(--brand-red);
+  background-color: var(--brand-blue);
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 700;
   padding: 0.2rem 0.65rem;
   border-radius: var(--radius-full);
+  border: 1px solid rgba(184, 189, 194, 0.35);
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
   letter-spacing: 0.03em;
-  box-shadow: 0 2px 8px var(--brand-red-glow);
+  box-shadow: 0 2px 8px var(--brand-blue-glow);
 }
 
 .live-dot {
@@ -192,7 +205,7 @@ html[dir="rtl"] body {
 
 .app-subtitle {
   font-size: 0.82rem;
-  color: #b5c7f0;
+  color: #b8d4ee;
   font-weight: 500;
 }
 
@@ -235,7 +248,8 @@ html[dir="rtl"] body {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background-color: var(--brand-red);
+  background-color: var(--brand-blue);
+  border: 1.5px solid rgba(184, 189, 194, 0.55);
   color: #ffffff;
   font-size: 0.76rem;
   font-weight: 800;
@@ -274,7 +288,7 @@ html[dir="rtl"] body {
   background: #ffffff;
   color: var(--text-main);
   border-radius: var(--radius-md);
-  box-shadow: 0 10px 25px rgba(16, 33, 74, 0.25);
+  box-shadow: 0 10px 25px rgba(0, 27, 58, 0.24);
   border: 1px solid var(--surface-border);
   min-width: 210px;
   padding: 0.5rem 0;
@@ -426,17 +440,18 @@ html[dir="rtl"] .dropdown-item {
   border-color: rgba(255, 255, 255, 0.28);
 }
 
-/* Franchise Ready Red Primary Button */
+/* SAFA Cobalt Blue Primary Button */
 .btn-primary.btn-new-project {
-  background-color: var(--brand-red);
+  background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-light) 100%);
   color: #ffffff;
-  box-shadow: 0 4px 14px var(--brand-red-glow);
+  border: 1px solid rgba(184, 189, 194, 0.35);
+  box-shadow: 0 4px 14px var(--brand-blue-glow);
 }
 
 .btn-primary.btn-new-project:hover {
-  background-color: var(--brand-red-hover);
+  background: linear-gradient(135deg, var(--brand-blue-hover) 0%, var(--brand-blue) 100%);
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(236, 23, 58, 0.45);
+  box-shadow: 0 6px 18px rgba(0, 84, 166, 0.45);
 }
 
 /* ==========================================================================
@@ -477,7 +492,7 @@ html[dir="rtl"] .dropdown-item {
 
 .kpi-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px -4px rgba(26, 50, 107, 0.1);
+  box-shadow: 0 10px 24px -4px rgba(0, 43, 92, 0.1);
 }
 
 .kpi-info {
@@ -515,16 +530,16 @@ html[dir="rtl"] .dropdown-item {
   color: var(--brand-navy);
 }
 
-/* In Progress Card */
+/* In Progress Card (SAFA Cobalt Blue) */
 .card-in-progress {
-  border-left: 4.5px solid #0284c7;
+  border-left: 4.5px solid var(--brand-blue);
 }
 .card-in-progress .kpi-icon-box {
-  background-color: #e0f2fe;
-  color: #0284c7;
+  background-color: var(--brand-blue-subtle);
+  color: var(--brand-blue);
 }
 
-/* Delayed / Urgent Card (Franchise Ready Red) */
+/* Delayed / Urgent Card (Semantic Alert) */
 .card-delayed {
   border-left: 4.5px solid var(--brand-red);
 }
@@ -536,19 +551,19 @@ html[dir="rtl"] .dropdown-item {
   color: var(--brand-red);
 }
 
-/* Completed Card (Franchise Ready Navy) */
+/* Completed Card (SAFA Deep Navy) */
 .card-completed {
   border-left: 4.5px solid var(--brand-navy);
 }
 .card-completed .kpi-icon-box {
-  background-color: #e2e8f0;
+  background-color: #e6ecf2;
   color: var(--brand-navy);
 }
 
 /* RTL Mirrored Borders for KPI Cards */
 html[dir="rtl"] .card-in-progress {
   border-left: 1px solid var(--surface-border);
-  border-right: 4.5px solid #0284c7;
+  border-right: 4.5px solid var(--brand-blue);
 }
 html[dir="rtl"] .card-delayed {
   border-left: 1px solid var(--surface-border);
@@ -601,8 +616,8 @@ html[dir="rtl"] .card-completed {
 }
 
 .search-input-wrapper input:focus {
-  border-color: var(--brand-red);
-  box-shadow: 0 0 0 3px rgba(236, 23, 58, 0.12);
+  border-color: var(--brand-blue);
+  box-shadow: 0 0 0 3px rgba(0, 84, 166, 0.14);
 }
 
 .btn-clear-search {
@@ -733,7 +748,7 @@ html[dir="rtl"] .projects-table {
   border: none;
   white-space: nowrap;
   user-select: none;
-  border-bottom: 2.5px solid var(--brand-red);
+  border-bottom: 2.5px solid var(--brand-silver);
 }
 
 .projects-table thead th.sortable {
@@ -742,7 +757,7 @@ html[dir="rtl"] .projects-table {
 }
 
 .projects-table thead th.sortable:hover {
-  background-color: #213d7f;
+  background-color: #003a75;
 }
 
 .th-content {
@@ -787,7 +802,7 @@ html[dir="rtl"] .projects-table {
 }
 
 .dept-icon-box {
-  color: #3b82f6;
+  color: var(--brand-blue);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -940,7 +955,7 @@ html[dir="rtl"] .status-pill.completed::before {
 }
 
 .update-cell:hover {
-  background-color: rgba(54, 84, 164, 0.08);
+  background-color: rgba(0, 84, 166, 0.07);
 }
 
 .update-text {
@@ -986,7 +1001,7 @@ html[dir="rtl"] .status-pill.completed::before {
 }
 
 .date-cell svg {
-  color: #3b82f6;
+  color: var(--brand-blue);
 }
 
 .date-overdue {
@@ -1077,13 +1092,13 @@ html[dir="rtl"] .status-pill.completed::before {
   height: 8.5px;
   border-radius: 50%;
 }
-.dot-blue { background-color: #0284c7; }
+.dot-blue { background-color: var(--brand-blue); }
 .dot-red { background-color: var(--brand-red); }
 
 .inline-edit-hint {
   color: var(--brand-blue);
   font-weight: 600;
-  background: #eff6ff;
+  background: var(--brand-blue-subtle);
   padding: 0.2rem 0.6rem;
   border-radius: var(--radius-sm);
 }
@@ -1108,7 +1123,7 @@ html[dir="rtl"] .status-pill.completed::before {
   transition: color 0.15s ease;
 }
 .btn-text-action:hover {
-  color: var(--brand-red);
+  color: var(--brand-blue);
 }
 
 .last-sync-time {
@@ -1141,12 +1156,12 @@ html[dir="rtl"] .status-pill.completed::before {
 }
 
 /* ==========================================================================
-   Modals: Franchise Ready Branded Dialogs (Matches Screenshot 1 & 2)
+   Modals: SAFA Branded Dialogs
    ========================================================================== */
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(16, 33, 74, 0.72);
+  background-color: rgba(0, 27, 58, 0.72);
   backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
@@ -1166,7 +1181,7 @@ html[dir="rtl"] .status-pill.completed::before {
 .modal-dialog {
   background: var(--surface);
   border-radius: var(--radius-lg);
-  box-shadow: 0 20px 40px -8px rgba(16, 33, 74, 0.45);
+  box-shadow: 0 20px 40px -8px rgba(0, 27, 58, 0.45);
   width: 100%;
   max-width: 640px;
   overflow: hidden;
@@ -1183,15 +1198,15 @@ html[dir="rtl"] .status-pill.completed::before {
   max-width: 460px;
 }
 
-/* Modal Header: Franchise Ready Navy with Red Accent Line */
+/* Modal Header: SAFA Deep Navy with Metallic Silver Accent Line */
 .modal-header {
-  background: linear-gradient(180deg, #1b326d 0%, #10214a 100%);
+  background: linear-gradient(180deg, #003a75 0%, #002248 100%);
   color: #ffffff;
   padding: 1.15rem 1.5rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 3.5px solid var(--brand-red);
+  border-bottom: 3.5px solid var(--brand-silver);
 }
 
 .modal-title-wrap {
@@ -1201,7 +1216,7 @@ html[dir="rtl"] .status-pill.completed::before {
 }
 
 .modal-header-icon {
-  color: var(--brand-red);
+  color: var(--brand-silver-light);
   display: flex;
   align-items: center;
 }
@@ -1227,7 +1242,7 @@ html[dir="rtl"] .status-pill.completed::before {
   transition: background-color 0.15s ease;
 }
 .btn-modal-close:hover {
-  background: var(--brand-red);
+  background: var(--brand-blue);
 }
 
 .modal-body {
@@ -1284,7 +1299,7 @@ html[dir="rtl"] .status-pill.completed::before {
 
 .form-control:focus {
   border-color: var(--brand-blue);
-  box-shadow: 0 0 0 3px rgba(54, 84, 164, 0.15);
+  box-shadow: 0 0 0 3px rgba(0, 84, 166, 0.15);
 }
 
 .form-control.is-invalid {
@@ -1422,12 +1437,12 @@ input[type="range"]::-webkit-slider-thumb:hover {
 }
 
 .btn-save {
-  background-color: #2563eb;
+  background-color: var(--brand-blue);
   color: #ffffff;
-  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+  box-shadow: 0 2px 6px rgba(0, 84, 166, 0.3);
 }
 .btn-save:hover {
-  background-color: #1d4ed8;
+  background-color: var(--brand-blue-hover);
 }
 
 .modal-header-danger {
@@ -1450,6 +1465,9 @@ input[type="range"]::-webkit-slider-thumb:hover {
   height: 34px;
   width: auto;
   object-fit: contain;
+  background-color: #ffffff;
+  padding: 3px 7px;
+  border-radius: var(--radius-sm);
 }
 
 .login-alert {
@@ -1562,15 +1580,15 @@ html[dir="rtl"] .users-table th {
 }
 
 .role-badge.role-admin {
-  background-color: #fee2e2;
-  color: var(--brand-red);
-  border: 1px solid #fecaca;
+  background-color: var(--brand-blue-subtle);
+  color: var(--brand-blue);
+  border: 1px solid #b6d4f2;
 }
 
 .role-badge.role-user {
-  background-color: #e0f2fe;
-  color: #0369a1;
-  border: 1px solid #bae6fd;
+  background-color: #eef2f6;
+  color: var(--brand-steel);
+  border: 1px solid #cbd5e1;
 }
 
 /* ==========================================================================
@@ -1578,7 +1596,7 @@ html[dir="rtl"] .users-table th {
    ========================================================================== */
 .login-body {
   min-height: 100vh;
-  background: linear-gradient(135deg, #0e1e44 0%, #172c60 50%, #0a1636 100%);
+  background: linear-gradient(135deg, #001b3a 0%, #003366 50%, #002248 100%);
   display: flex;
   flex-direction: column;
   position: relative;
@@ -1588,8 +1606,8 @@ html[dir="rtl"] .users-table th {
 /* Top Ambient Bar */
 .login-ambient-bar {
   width: 100%;
-  border-bottom: 3px solid var(--brand-red);
-  background: rgba(10, 22, 54, 0.6);
+  border-bottom: 3px solid var(--brand-silver);
+  background: rgba(0, 27, 58, 0.65);
   backdrop-filter: blur(8px);
   position: relative;
   z-index: 20;
@@ -1660,7 +1678,7 @@ html[dir="rtl"] .users-table th {
   left: 0;
   right: 0;
   height: 5px;
-  background: linear-gradient(90deg, var(--brand-blue) 0%, var(--brand-red) 100%);
+  background: linear-gradient(90deg, var(--brand-blue) 0%, var(--brand-steel) 65%, var(--brand-silver) 100%);
 }
 
 .login-logo-container {
@@ -1803,18 +1821,18 @@ html[dir="rtl"] .login-credentials-box {
 /* Submit Login Button */
 .btn-submit-login {
   width: 100%;
-  background: var(--brand-red);
+  background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-light) 100%);
   color: #ffffff;
   padding: 0.8rem 1.25rem;
   font-size: 0.95rem;
   font-weight: 700;
-  box-shadow: 0 4px 16px var(--brand-red-glow);
+  box-shadow: 0 4px 16px var(--brand-blue-glow);
   margin-top: 0.5rem;
 }
 .btn-submit-login:hover {
-  background: var(--brand-red-hover);
+  background: linear-gradient(135deg, var(--brand-blue-hover) 0%, var(--brand-blue) 100%);
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(236, 23, 58, 0.45);
+  box-shadow: 0 6px 20px rgba(0, 84, 166, 0.45);
 }
 
 .login-alt-actions {
@@ -1830,7 +1848,7 @@ html[dir="rtl"] .login-credentials-box {
   transition: color 0.15s ease;
 }
 .link-guest-mode:hover {
-  color: var(--brand-red);
+  color: var(--brand-navy);
   text-decoration: underline;
 }
 
@@ -1853,10 +1871,10 @@ html[dir="rtl"] .login-credentials-box {
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background-color: var(--brand-red);
+  background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-light) 100%);
   color: #ffffff;
-  border: none;
-  box-shadow: 0 4px 18px var(--brand-red-glow);
+  border: 1.5px solid rgba(184, 189, 194, 0.4);
+  box-shadow: 0 4px 18px var(--brand-blue-glow);
   cursor: pointer;
   z-index: 90;
   align-items: center;
@@ -2061,14 +2079,14 @@ html[dir="rtl"] .toast-info { border-left: none; border-right: 4px solid #38bdf8
 }
 
 /* ==========================================================================
-   Franchise Ready Executive Brand Footer & Version Badge
+   SAFA Executive Brand Footer & Version Badge
    ========================================================================== */
 .app-footer {
   margin-top: auto;
-  background: linear-gradient(180deg, #162b61 0%, #10214a 100%);
+  background: linear-gradient(180deg, #003366 0%, #001c3d 100%);
   color: #e2e8f0;
-  border-top: 4px solid var(--brand-red);
-  box-shadow: 0 -4px 20px rgba(16, 33, 74, 0.16);
+  border-top: 4px solid var(--brand-silver);
+  box-shadow: 0 -4px 20px rgba(0, 27, 58, 0.18);
 }
 
 .footer-container {
@@ -2127,7 +2145,7 @@ html[dir="rtl"] .toast-info { border-left: none; border-right: 4px solid #38bdf8
   font-family: var(--font-ar);
   font-size: 0.85rem;
   font-weight: 700;
-  color: #93c5fd;
+  color: #a8d0f5;
   margin-top: 2px;
 }
 
@@ -2144,7 +2162,7 @@ html[dir="rtl"] .toast-info { border-left: none; border-right: 4px solid #38bdf8
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #93c5fd;
+  color: #a8d0f5;
   margin: 0 0 0.9rem;
 }
 
@@ -2170,7 +2188,7 @@ html[dir="rtl"] .toast-info { border-left: none; border-right: 4px solid #38bdf8
 
 .footer-nav-list a::before {
   content: '›';
-  color: var(--brand-red);
+  color: var(--brand-silver-light);
   font-weight: 800;
   font-size: 1rem;
   line-height: 1;
@@ -2203,8 +2221,8 @@ html[dir="rtl"] .footer-nav-list a:hover {
   gap: 0.45rem;
   padding: 0.35rem 0.8rem;
   border-radius: var(--radius-full);
-  background: rgba(54, 84, 164, 0.42);
-  border: 1px solid rgba(147, 197, 253, 0.38);
+  background: rgba(0, 84, 166, 0.42);
+  border: 1px solid rgba(184, 189, 194, 0.38);
   color: #ffffff;
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -2222,8 +2240,8 @@ html[dir="rtl"] .footer-nav-list a:hover {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--brand-red);
-  box-shadow: 0 0 8px rgba(236, 23, 58, 0.7);
+  background: var(--brand-blue-light);
+  box-shadow: 0 0 8px rgba(26, 115, 200, 0.7);
 }
 
 .footer-security-pill {
@@ -2275,12 +2293,12 @@ html[dir="rtl"] .footer-nav-list a:hover {
 }
 
 .footer-sep {
-  color: var(--brand-red);
+  color: var(--brand-silver);
 }
 
 .footer-version-inline {
   font-family: var(--font-mono);
-  color: #93c5fd;
+  color: #a8d0f5;
   font-weight: 600;
 }
 
@@ -2319,7 +2337,7 @@ html[dir="rtl"] .footer-nav-list a:hover {
 }
 
 /* ==========================================================================
-   Print / Export PDF Optimization with Franchise Ready Branding
+   Print / Export PDF Optimization with SAFA Branding
    ========================================================================== */
 @media print {
   body {
@@ -2344,7 +2362,7 @@ html[dir="rtl"] .footer-nav-list a:hover {
     display: block !important;
     padding-bottom: 1.5rem;
     margin-bottom: 1.5rem;
-    border-bottom: 3px solid #ec173a;
+    border-bottom: 3px solid #0054a6;
   }
 
   .print-brand-wrap {
@@ -2362,7 +2380,7 @@ html[dir="rtl"] .footer-nav-list a:hover {
   .print-header-cover h2 {
     font-size: 1.35rem;
     font-weight: 800;
-    color: #1a326b;
+    color: #002b5c;
     margin: 0;
   }
 
@@ -2394,7 +2412,7 @@ html[dir="rtl"] .footer-nav-list a:hover {
   }
 
   .projects-table thead th {
-    background-color: #1a326b !important;
+    background-color: #002b5c !important;
     color: #ffffff !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
