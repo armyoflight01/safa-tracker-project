@@ -71,7 +71,7 @@ try {
         $status['users_count'] = (int)$pdo->query("SELECT COUNT(*) FROM `users`")->fetchColumn();
         $status['projects_count'] = (int)$pdo->query("SELECT COUNT(*) FROM `projects`")->fetchColumn();
         $status['depts_count'] = (int)$pdo->query("SELECT COUNT(*) FROM `departments`")->fetchColumn();
-        $status['message'] = 'Database and authentic Franchise Ready datasets installed successfully!';
+        $status['message'] = 'Database and authentic Safa Al Basira datasets installed successfully!';
     } elseif ($action === 'clear_lockout') {
         if ($status['db_exists']) {
             $pdo = getDbConnection(true);
@@ -114,7 +114,7 @@ if ($format === 'json') {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Franchise Ready | Database Setup & Diagnostics</title>
+  <title>Safa Al Basira | Database Setup & Diagnostics</title>
   <link rel="icon" type="image/png" href="../assets/logo.png">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -303,7 +303,7 @@ if ($format === 'json') {
     <div class="header">
       <img src="../assets/logo.png" alt="SAFA - Safaa Al Basira Logo" class="logo-img">
       <h1 class="title">Database Setup & Diagnostics</h1>
-      <p class="subtitle">Franchise Ready Saudi Arabia • Project & Updates Tracker</p>
+      <p class="subtitle">Safa Al Basira Saudi Arabia • Project & Updates Tracker</p>
     </div>
 
     <div class="content">
@@ -408,7 +408,7 @@ if ($format === 'json') {
     </div>
 
     <div class="footer">
-      &copy; <?= date('Y') ?> Franchise Ready Saudi Arabia &bull; فرنشايز ريدي السعودية. All rights reserved.
+      &copy; <?= date('Y') ?> Safa Al Basira Saudi Arabia &bull; شركة صفاء البصيرة. All rights reserved.
     </div>
   </div>
 

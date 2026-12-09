@@ -37,7 +37,7 @@
     en: {
       langToggleText: 'العربية',
       liveStatus: 'Live Status',
-      appSubtitle: 'Franchise Ready Saudi Arabia • فرنشايز ريدي',
+      appSubtitle: 'Safa Al Basira Saudi Arabia • شركة صفاء البصيرة',
       loginPageTitle: 'Executive Portal Sign In',
       loginPageDesc: 'Enter your administrative or staff credentials to access the Project & Updates Tracker.',
       lblUsername: 'Username',
@@ -54,7 +54,7 @@
     ar: {
       langToggleText: 'English',
       liveStatus: 'حالة مباشرة',
-      appSubtitle: 'فرنشايز ريدي السعودية • المتابعة التنفيذية',
+      appSubtitle: 'صفاء البصيرة السعودية • المتابعة التنفيذية',
       loginPageTitle: 'تسجيل الدخول إلى البوابة التنفيذية',
       loginPageDesc: 'أدخل بيانات تسجيل الدخول الإدارية أو الوظيفية للوصول إلى نظام متابعة المشاريع والتحديثات.',
       lblUsername: 'اسم المستخدم',

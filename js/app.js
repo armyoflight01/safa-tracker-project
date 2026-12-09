@@ -53,7 +53,7 @@
       langToggleText: 'العربية',
       appTitle: 'Project & Updates Tracker',
       liveStatus: 'Live Status',
-      appSubtitle: 'Franchise Ready Saudi Arabia • فرنشايز ريدي • Executive Oversight of Active Initiatives & Milestone Progress',
+      appSubtitle: 'Safa Al Basira Saudi Arabia • شركة صفاء البصيرة • Executive Oversight of Active Initiatives & Milestone Progress',
       printPdf: 'Print / Export PDF',
       exportCsv: 'Export CSV',
       newProject: 'New Project',
@@ -110,7 +110,7 @@
       deleteConfirmPrefix: 'Are you sure you want to remove project',
       deleteWarning: 'This action cannot be undone.',
       btnConfirmDelete: 'Delete Project',
-      printTitle: 'FRANCHISE READY SAUDI ARABIA • فرنشايز ريدي',
+      printTitle: 'SAFA AL BASIRA SAUDI ARABIA • شركة صفاء البصيرة',
       printSub: 'EXECUTIVE PROJECT & OPERATIONAL UPDATES REPORT',
       printGen: 'Generated on',
       printPortal: 'Executive Management Portal',
@@ -132,7 +132,7 @@
       hintDefaultCreds: 'Default Admin Login:',
       btnSignIn: 'Sign In',
       appVersion: 'Version 1.1.0',
-      footerBrandName: 'Franchise Ready Saudi Arabia',
+      footerBrandName: 'Safa Al Basira Saudi Arabia',
       footerBrandDesc: 'Executive Project & Updates Tracker for real-time initiative oversight, milestone progress tracking, and multi-department operational coordination.',
       footerQuickLinks: 'Portal Navigation',
       footerLinkDashboard: 'Executive Dashboard',
@@ -163,13 +163,13 @@
       btnEdit: 'Edit This User',
       toastUserUpdated: 'User and password updated successfully',
       btnClose: 'Close',
-      toastSampleRestored: 'Franchise Ready sample projects restored',
+      toastSampleRestored: 'Safa Al Basira sample projects restored',
       toastProjectSaved: 'Project saved successfully',
       toastProjectAdded: 'New project added to tracker',
       toastProjectUpdated: 'Project updated successfully',
       toastProjectDeleted: 'Project removed successfully',
       toastUpdateSaved: 'Operational update saved',
-      toastCsvExported: 'Franchise Ready data exported to CSV',
+      toastCsvExported: 'Safa Al Basira data exported to CSV',
       toastStorageError: 'Storage error: unable to save changes',
       toastLoginSuccess: 'Welcome back',
       toastLoginError: 'Invalid username or password',
@@ -183,7 +183,7 @@
       langToggleText: 'English',
       appTitle: 'نظام متابعة المشاريع والتحديثات',
       liveStatus: 'حالة مباشرة',
-      appSubtitle: 'فرنشايز ريدي السعودية • المتابعة التنفيذية للمشاريع النشطة ونسب الإنجاز التشغيلي',
+      appSubtitle: 'صفاء البصيرة السعودية • المتابعة التنفيذية للمشاريع النشطة ونسب الإنجاز التشغيلي',
       printPdf: 'طباعة / تصدير PDF',
       exportCsv: 'تصدير CSV',
       newProject: 'مشروع جديد',
@@ -240,7 +240,7 @@
       deleteConfirmPrefix: 'هل أنت متأكد من رغبتك في حذف المشروع',
       deleteWarning: 'لا يمكن التراجع عن هذا الإجراء.',
       btnConfirmDelete: 'تأكيد الحذف',
-      printTitle: 'فرنشايز ريدي السعودية • FRANCHISE READY',
+      printTitle: 'صفاء البصيرة السعودية • SAFA AL BASIRA',
       printSub: 'تقرير متابعة المشاريع والتحديثات التشغيلية التنفيذية',
       printGen: 'تم الاستخراج في',
       printPortal: 'بوابة الإدارة التنفيذية',
@@ -262,7 +262,7 @@
       hintDefaultCreds: 'بيانات تسجيل الدخول الافتراضية:',
       btnSignIn: 'تسجيل الدخول',
       appVersion: 'الإصدار 1.1.0',
-      footerBrandName: 'فرنشايز ريدي السعودية',
+      footerBrandName: 'صفاء البصيرة السعودية',
       footerBrandDesc: 'نظام المتابعة التنفيذية للمشاريع والتحديثات لمراقبة المبادرات ونسب الإنجاز والتنسيق التشغيلي بين الإدارات بشكل مباشر.',
       footerQuickLinks: 'روابط البوابة',
       footerLinkDashboard: 'لوحة التحكم التنفيذية',
@@ -293,13 +293,13 @@
       btnEdit: 'تعديل هذا المستخدم',
       toastUserUpdated: 'تم تحديث بيانات المستخدم وكلمة المرور بنجاح',
       btnClose: 'إغلاق',
-      toastSampleRestored: 'تمت استعادة مشاريع فرنشايز ريدي التجريبية',
+      toastSampleRestored: 'تمت استعادة مشاريع صفاء البصيرة التجريبية',
       toastProjectSaved: 'تم حفظ المشروع بنجاح',
       toastProjectAdded: 'تمت إضافة المشروع الجديد بنجاح',
       toastProjectUpdated: 'تم تحديث بيانات المشروع بنجاح',
       toastProjectDeleted: 'تم حذف المشروع بنجاح',
       toastUpdateSaved: 'تم حفظ التحديث التشغيلي',
-      toastCsvExported: 'تم تصدير بيانات فرنشايز ريدي إلى ملف CSV',
+      toastCsvExported: 'تم تصدير بيانات صفاء البصيرة إلى ملف CSV',
       toastStorageError: 'خطأ في التخزين: تعذر حفظ التعديلات',
       toastLoginSuccess: 'مرحباً بك',
       toastLoginError: 'اسم المستخدم أو كلمة المرور غير صحيحة',
@@ -1267,8 +1267,8 @@
     if (el.btnResetData) {
       el.btnResetData.addEventListener('click', () => {
         const confirmMsg = currentLang === 'ar'
-          ? 'هل تريد استعادة مشاريع فرنشايز ريدي التجريبية الافتراضية؟'
-          : 'Reset tracker to default Franchise Ready sample projects?';
+          ? 'هل تريد استعادة مشاريع صفاء البصيرة التجريبية الافتراضية؟'
+          : 'Reset tracker to default Safa Al Basira sample projects?';
 
         if (confirm(confirmMsg)) {
           projects = JSON.parse(JSON.stringify(DEFAULT_SAMPLE_PROJECTS));
@@ -2573,7 +2573,7 @@
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement('a');
     link.setAttribute('href', encodedUri);
-    link.setAttribute('download', `Franchise_Ready_Projects_${currentLang}_${new Date().toISOString().split('T')[0]}.csv`);
+    link.setAttribute('download', `Safa_Al_Basira_Projects_${currentLang}_${new Date().toISOString().split('T')[0]}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
